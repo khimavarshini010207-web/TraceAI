@@ -1,0 +1,6 @@
+{
+  "name": "TRACE AI — Lost & Found Detective",
+  "description": "Don't just report a lost item. Let AI find it. Intelligent lost-and-found platform with Gemini Vision analysis, explainable multi-factor matching, and human-reviewed ownership verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
